@@ -1,3 +1,4 @@
+---
 title: 'NAS 部署 Suwayomi：本地、在线漫画阅读器'
 description: 'Suwayomi 是一套免费、开源的自托管漫画阅读服务。它可以在 NAS 上运行 Mihon（原 Tachiyomi）兼容扩展，也能直接管理 NAS 中已有的本地漫画，再通过浏览器或兼容客户端阅读。'
 pubDate: 'Nov 02 2026'
