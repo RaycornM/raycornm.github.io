@@ -112,7 +112,7 @@ services:
 <span style="color: rgb(51, 51, 51)">部署成功后通过nas的ip:port参数配置的端口号打开web端，填入环境变量里【authInfo】的设置的用户名密码进行登录，就来到了主页。</span>  
 <span style="color: rgb(51, 51, 51)">输入ip，端口号，用户名，密码即可进行远程ssh登录。</span>
 
-[https://gh-proxy.org/https://raw.githubusercontent.com/RaycornM/person-picture-bed/main/img/20261207114857475.png](https://gh-proxy.org/https://raw.githubusercontent.com/RaycornM/person-picture-bed/main/img/20261207114857475.png)
+![](https://gh-proxy.org/https://raw.githubusercontent.com/RaycornM/person-picture-bed/main/img/20261207114857475.png)
 
 #### 切换root权限
 
