@@ -1,6 +1,6 @@
 ---
 title: '如何使通过SSH连接NAS'
-description: '> **Stirling PDF** 是 GitHub 上排名第一的开源 PDF 处理平台，提供 50+ 种 PDF 工具'
+description: '用户可以通过SSH终端机登录并管理NAS系统，NAS开启SSH后可以使用电脑自带的终端用命令行连接，也可以用专门的客户端来连接。'
 pubDate: 'Dec 07 2026'
 tags: [NAS, 自托管, 工具, 教程, 网络]
 heroImage: 'https://gh-proxy.org/https://raw.githubusercontent.com/RaycornM/person-picture-bed/main/img/20261207115300995.png'
