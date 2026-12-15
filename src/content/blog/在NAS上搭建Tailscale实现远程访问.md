@@ -137,7 +137,7 @@ services:
 
 1. 右键任务栏中的 Tailscale 图标，选择Network Devices -> My Devices -> 连接的NAS的名称，点击NAS名称自动复制Tailscale提供的ip地址。
 
-![image](assets/image-20261214203939-n2doxrp.png)
+![](https://gh-proxy.org/https://raw.githubusercontent.com/RaycornM/person-picture-bed/main/img/20261214203927899.png)
 
 2. 打开文件资源管理器，右键点击 **此电脑** ，选择映射网络驱动器。
 
